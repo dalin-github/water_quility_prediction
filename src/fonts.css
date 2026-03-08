@@ -1,0 +1,23 @@
+/* Custom font imports */
+@font-face {
+  font-family: 'OS Siemreap';
+  src: url('/fonts/OSSiemreap-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/Roboto-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Utility classes for bilingual support */
+.font-khmer {
+  font-family: 'OS Siemreap', sans-serif;
+}
+
+.font-english {
+  font-family: 'Roboto', sans-serif;
+}

@@ -1,0 +1,38 @@
+/* Theme overrides for Tailwind */
+
+:root {
+  --color-primary: #2563eb;   /* blue-600 */
+  --color-secondary: #6b7280; /* gray-500 */
+  --color-success: #16a34a;   /* green-600 */
+  --color-warning: #f59e0b;   /* amber-500 */
+  --color-danger: #dc2626;    /* red-600 */
+
+  --font-base: 'Roboto', sans-serif;
+  --font-khmer: 'OS Siemreap', sans-serif;
+}
+
+/* Light mode */
+body {
+  background-color: #f9fafb; /* gray-50 */
+  color: #111827;            /* gray-900 */
+  font-family: var(--font-base);
+}
+
+/* Dark mode */
+.dark body {
+  background-color: #1f2937; /* gray-800 */
+  color: #f9fafb;            /* gray-50 */
+}
+
+/* Utility classes */
+.text-primary {
+  color: var(--color-primary);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.text-khmer {
+  font-family: var(--font-khmer);
+}

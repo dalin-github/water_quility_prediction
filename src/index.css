@@ -1,0 +1,25 @@
+/* Import custom fonts */
+@import './fonts.css';
+
+/* Import theme overrides */
+@import './theme.css';
+
+/* Import Tailwind base styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global resets */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f9fafb; /* light gray background */
+  color: #111827; /* neutral text */
+}
+
+/* Utility for bilingual text */
+.km-text {
+  font-family: 'OS Siemreap', sans-serif;
+}
